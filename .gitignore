@@ -1,0 +1,15 @@
+# Python/dbt artifacts
+__pycache__/
+*.pyc
+target/
+logs/
+.env
+.env.*
+secrets.yml
+
+# CI artifacts
+*.sqlite
+
+# OS files
+.DS_Store
+
